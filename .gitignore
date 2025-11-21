@@ -1,4 +1,7 @@
 build/
 x64/
+
 *.sln
 *.vcxproj
+
+.vs/
